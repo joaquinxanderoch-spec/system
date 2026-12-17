@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,  initial-scale=1">
+<title>Carrito | System</title>
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+	<div class="barra-superior">
+		<div class="contenedor">
+			<span>Tel: 904 666 000 · Lun a Sáb 9:00 a 18:00 </span>
+			<a href="contacto.html">Contactos</a>
+	</div> 
+	</div>
+	<!-- encabezado: logo, buscador y carrito -->
+	<header class="encabezado">
+    <div class="contenedor">
+		
+        <a class="logo" href="index.html">
+			<img src="imagenes/logo_horizontal.png" alt="system">
+        </a>
+		<form class="buscador">
+			<input type="text" placeholder="Buscar productos">
+   <button type="submit">Buscar</button>
+</form>
+	<a class="carrito-enlace" href="carrito.html">
+   Carrito <span class="carrito-contador">0</span>
+			</a>
+		    </div>
+</header>
+	<nav class="menu">
+   <ul>
+        <li><a  href="index.html"> Inicio</a></li>
+	    <li><a href="tienda.html"> Tienda</a></li>
+	    <li><a href="carrito.html"> Carrito</a></li>
+	    <li><a class="actual" href="pago.html"> Pago</a></li>
+	    <li><a href="login.html"> Ingresar</a></li>
+	    <li><a href="nosotros.html"> Nosotros</a></li>
+	    <li><a href="contacto.html"> Contacto</a></li>
+   </ul>
+</nav>
+	<main>
+		<div class="contenedor">
+		<h1>Pago</h1>
+		<p id="total-pago"></p>
+		<form id="form-pago">
+		<input type="radio" id="metodo-yape" name="metodo" value="yape">
+<label for="metodo-yape">Yape</label>
+				
+		  <input type="radio" id="metodo-plin" name="metodo" value="plin">
+<label for="metodo-plin">Plin</label>
+				
+				<input type="radio" id="metodo-visa" name="metodo" value="visa">
+<label for="metodo-visa">Visa</label>
+				<div id="panel-yape">Yapea al 904 666 000</div>
+				
+				<div id="panel-plin">Plinea al 904 666 000</div>
+				
+				<div id="panel-visa">Ingresa un número de tarjeta de prueba
+					<label for="tarjeta">Numero de tarjeta</label>
+				<input type="text" id="tarjeta" name="tarjeta">
+				</div>
+		<label for="operacion">Código de operación (Yape o Plin)</label>
+			<input type="text" id="operacion" name="operacion">
+			<button type="submit">Confirmar pago</button> 
+				<p id="msg-pago"></p>
+</form>
+			<div id="confirmacion"></div>
+		</div>
+			</main>
+	
+		<script src="js/tienda.js"></script>
+</body>
+</html>  

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,  initial-scale=1">
+<title>Tienda | System</title>
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+	<div class="barra-superior">
+		<div class="contenedor">
+			<span>Tel: 904 666 000 · Lun a Sáb 9:00 a 18:00 </span>
+			<a href="contacto.html">Contactos</a>
+	</div> 
+	</div>
+	<!-- encabezado: logo, buscador y carrito -->
+	<header class="encabezado">
+    <div class="contenedor">
+		
+        <a class="logo" href="index.html">
+			<img src="imagenes/logo_horizontal.png" alt="system">
+        </a>
+		<form class="buscador">
+			<input type="text" placeholder="Buscar productos">
+   <button type="submit">Buscar</button>
+</form>
+	<a class="carrito-enlace" href="carrito.html">
+   Carrito <span class="carrito-contador">0</span>
+			</a>
+		    </div>
+</header>
+	<nav class="menu">
+   <ul>
+      <li><a href="index.html"> Inicio</a></li>
+	    <li><a class="actual" href="tienda.html"> Tienda</a></li>
+	    <li><a href="carrito.html"> Carrito</a></li>
+	    <li><a href="pago.html"> Pago</a></li>
+	    <li><a href="login.html"> Ingresar</a></li>
+	    <li><a href="nosotros.html"> Nosotros</a></li>
+	    <li><a href="contacto.html"> Contacto</a></li>
+   </ul>
+</nav>
+	<!-- Catálogo de productos -->
+    <div class="contenedor">
+        <h1>Tienda</h1>
+        <div class="productos">
+          <article class="producto" data-id="mon-caixun" data-nombre="Monitor Gamer Plano Caixun C24F4F 24 FHD VA 180 Hz" data-precio="359.00" data-stock="5" data-categoria="monitor" data-socket="AM4">
+				 <img src="imagenes/monitor-caixun-c24f4f.jpg" alt="Monitor Gamer Plano Caixun C24F4F 24 FHD VA 180 Hz"> 
+				<h3>Monitor Gamer Plano Caixun C24F4F 24" FHD VA 180 Hz</h3>
+				<ul class="specs">
+				<li>Pantalla de 24 pulgadas</li>
+				<li>Full HD 1920 x 1080</li>
+				<li>180 Hz y 1 ms MPRT</li>
+				<li>Entradas HDMI y DisplayPort</li>
+				</ul>
+				<p class="precio">S/ 359.00</p>
+				<p class="stock">Stock: 5 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+			   <article class="producto" data-id="mon-lg24" data-nombre="Monitor Gamer LG UltraGear G4 24 144 Hz FHD" data-precio="389.00" data-stock="6" data-categoria="monitor" data-socket="AM4">
+				<img src="imagenes/monitor-lg-ultragear-g4-24.jpg" alt="Monitor Gamer LG UltraGear G4 24 144 Hz FHD">
+<h3>Monitor Gamer LG UltraGear G4 24" 144 Hz FHD</h3>
+				<ul class="specs">
+				<li>Pantalla de 24 pulgadas</li>
+				<li>Full HD</li>
+				<li>144 Hz</li>
+				<li>Respuesta de 1 ms MBR</li>
+				</ul>
+				<p class="precio">S/ 389.00</p>
+				<p class="stock">Stock: 6 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+			   <article class="producto" data-id="mon-innos34" data-nombre="Monitor Gamer Innos 34Q20G 34 UWQHD 200 Hz curvo" data-precio="771.00" data-stock="4" data-categoria="monitor" data-socket="LGA1700">
+				 <img src="imagenes/monitor-innos-34q20g-curvo.jpg" alt="Monitor Gamer Innos 34Q20G 34 UWQHD 200 Hz curvo"> 
+				<h3>Monitor Gamer Innos 34Q20G 34" UWQHD 200 Hz curvo</h3>
+				<ul class="specs">
+				<li>Pantalla curva de 34 pulgadas</li>
+				<li>Resolución UWQHD</li>
+				<li>200 Hz</li>
+				<li>Respuesta de 1 ms</li>
+				</ul>
+				<p class="precio">S/ 771.00</p>
+				<p class="stock">Stock: 4 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="aud-hp8001" data-nombre="Audífono Gamer HP DHE-8001U USB" data-precio="79.90" data-stock="8" data-categoria="audio" data-socket="AM4" data-ram="DDR4">
+				 <img src="imagenes/audifonos-hp-dhe-8001u.jpg" alt="Audífono Gamer HP DHE-8001U USB"> 
+				<h3>Audífono Gamer HP DHE-8001U USB</h3>
+				<ul class="specs">
+				<li>Altavoces de 50 mm</li>
+				<li>Micrófono flexible de 360°</li>
+				<li>Luces LED azules</li>
+				<li>Conexión USB</li>
+				</ul>
+				<p class="precio">S/ 79.90</p>
+				<p class="stock">Stock: 8 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="aud-g335" data-nombre="Audífonos Logitech G335 Negro" data-precio="220.00" data-stock="7" data-categoria="audio" data-socket="AM4" data-ram="DDR4">
+				 <img src="imagenes/audifonos-logitech-g335.jpg" alt="Audífonos Logitech G335 Negro"> 
+				<h3>Audífonos Logitech G335 Negro</h3>
+				<ul class="specs">
+				<li>Diseño ligero</li>
+				<li> Micrófono incluido</li>
+				<li>Conexión de 3.5 mm</li>
+				<li>Respuesta de 20 Hz a 20 kHz</li>
+				</ul>
+				<p class="precio">S/ 220.00</p>
+				<p class="stock">Stock: 7 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+		  <article class="producto" data-id="aud-sm7db" data-nombre="Shure SM7dB Micrófono Vocal Dinámico" data-precio="3229.00" data-stock="2" data-categoria="microfono" data-socket="LGA1700" data-ram="DDR4">
+				 <img src="imagenes/microfono-shure-sm7db.jpg" alt="Shure SM7dB Micrófono Vocal Dinámico"> 
+				<h3>Shure SM7dB Micrófono Vocal Dinámico</h3>
+				<ul class="specs">
+				<li>FoDinámico cardioide</li>
+				<li>Preamplificador integrado</li>
+				<li>Control de ganancia</li>
+				<li>Respuesta de 50 Hz a 20 kHz</li>
+				</ul>
+				<p class="precio">S/ 3229.00</p>
+				<p class="stock">Stock: 2 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="per-g502x" data-nombre="Mouse Logitech G502 X Plus Blanco" data-precio="520.19" data-stock="6" data-categoria="periferico" data-ram="DDR4">
+				 <img src="imagenes/mouse-logitech-g502x-plus.jpg" alt="Mouse Logitech G502 X Plus Blanco"> 
+				<h3>Mouse Logitech G502 X Plus Blanco</h3>
+				<ul class="specs">
+				<li>Inalámbrico Lightspeed</li>
+				<li>Sensor de hasta 25600 DPI</li>
+				<li>Interruptores Lightforce</li>
+				<li>Iluminación RGB
+</li>
+				</ul>
+				<p class="precio">S/ 520.00</p>
+				<p class="stock">Stock: 6 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="per-k65" data-nombre="Teclado Gamer Corsair K65 RGB Mini 60%" data-precio="239.00" data-stock="3" data-categoria="teclado" data-ram="DDR4">
+				 <img src="imagenes/teclado-corsair-k65-mini.jpg" alt="Teclado Gamer Corsair K65 RGB Mini 60%"> 
+				<h3>Teclado Gamer Corsair K65 RGB Mini 60%</h3>
+				<ul class="specs">
+				<li>Mecánico de formato 60%</li>
+				<li>Switches Cherry MX Speed</li>
+				<li> Iluminación RGB</li>
+				<li>Cable USB-C trenzado</li>
+				</ul>
+				<p class="precio"> S/239.00</p>
+				<p class="stock">Stock: 3 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="per-g305" data-nombre="Mouse Logitech G305 Lightspeed" data-precio="299.00" data-stock="5" data-categoria="mouse" data-ram="DDR5">
+				 <img src="imagenes/mouse-logitech-g305.jpg" alt="Mouse Logitech G305 Lightspeed"> 
+				<h3>Mouse Logitech G305 Lightspeed</h3>
+				<ul class="specs">
+				<li>Inalámbrico Lightspeed</li>
+				<li>TSensor HERO hasta 12000 DPI</li>
+				<li>6 botones programables</li>
+					<li>Funciona con 1 pila AA</li>
+				</ul>
+				<p class="precio">S/ 299.00</p>
+				<p class="stock">Stock: 5 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="gpu-4060" data-nombre="Tarjeta de video MSI GeForce RTX 4060 Ventus 2X OC 8 GB" data-precio="1549.00" data-stock="3" data-categoria="tarjeta">
+				 <img src="imagenes/msi-rtx4060-ventus-2x.jpg" alt="Tarjeta de video MSI GeForce RTX 4060 Ventus 2X OC 8 GB"> 
+				<h3>Tarjeta de video MSI GeForce RTX 4060 Ventus 2X OC 8 GB</h3>
+				<ul class="specs">
+				<li>8 GB GDDR6</li>
+				<li>Bus de 128 bits</li>
+				<li>PCI Express 4.0</li>
+				</ul>
+				<p class="precio">S/ 1549.00</p>
+				<p class="stock">Stock: 3 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="gpu-3060" data-nombre="Tarjeta de video Gigabyte GeForce RTX 3060 Gaming OC 12 GB " data-precio="1495.00" data-stock="4" data-categoria="tarjeta">
+				 <img src="imagenes/gigabyte-rtx3060-windforce-12gb.jpg" alt="Tarjeta de video Gigabyte GeForce RTX 3060 Gaming OC 12 GB "> 
+				<h3> Tarjeta de video Gigabyte GeForce RTX 3060 Gaming OC 12 GB </h3>
+				<ul class="specs">
+				<li>12 GB GDDR6</li>
+				<li>Bus de 192 bits</li>
+				<li> PCI Express 4.0</li>
+				</ul>
+				<p class="precio"> S/ 1495.00</p>
+				<p class="stock">Stock: 4 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+	      <article class="producto" data-id="gpu-3050" data-nombre="Tarjeta de video ASUS Dual GeForce RTX 3050 OC 6 GB" data-precio="1268.00" data-stock="5" data-categoria="tarjeta">
+				 <img src="imagenes/asus-dual-rtx3050-6gb.jpg" alt="Tarjeta de video ASUS Dual GeForce RTX 3050 OC 6 GB"> 
+				<h3>Tarjeta de video ASUS Dual GeForce RTX 3050 OC 6 GB</h3>
+				<ul class="specs">
+				<li>6 GB GDDR6</li>
+				<li>Bus de 96 bits</li>
+				<li>PCI Express 4.0</li>
+				</ul>
+				<p class="precio"> S/ 1268.00</p>
+				<p class="stock">Stock: 5 unid.</p>
+				<button class="btn-agregar"> Añadir al carrito </button>
+				</article>
+			
+			
+			
+		</div>
+		</div>
+		<script src="js/tienda.js"></script>
+</body>
+</html>  

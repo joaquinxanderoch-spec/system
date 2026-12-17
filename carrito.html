@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,  initial-scale=1">
+<title>Carrito | System</title>
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+	<div class="barra-superior">
+		<div class="contenedor">
+			<span>Tel: 904 666 000 · Lun a Sáb 9:00 a 18:00 </span>
+			<a href="contacto.html">Contactos</a>
+	</div> 
+	</div>
+	<!-- encabezado: logo, buscador y carrito -->
+	<header class="encabezado">
+    <div class="contenedor">
+		
+        <a class="logo" href="index.html">
+			<img src="imagenes/logo_horizontal.png" alt="system">
+        </a>
+		<form class="buscador">
+			<input type="text" placeholder="Buscar productos">
+   <button type="submit">Buscar</button>
+</form>
+	<a class="carrito-enlace" href="carrito.html">
+   Carrito <span class="carrito-contador">0</span>
+			</a>
+		    </div>
+</header>
+	<nav class="menu">
+   <ul>
+      <li><a  href="index.html"> Inicio</a></li>
+	    <li><a href="tienda.html"> Tienda</a></li>
+	    <li><a class="actual" href="carrito.html"> Carrito</a></li>
+	    <li><a href="pago.html"> Pago</a></li>
+	    <li><a href="login.html"> Ingresar</a></li>
+	    <li><a href="nosotros.html"> Nosotros</a></li>
+	    <li><a href="contacto.html"> Contacto</a></li>
+   </ul>
+</nav>
+	<main>
+		<div class="contenedor">
+		<h1>Carrito</h1>
+		<table> 
+		<thead>
+			<tr>
+		<th>Producto</th>
+			<th>Precio</th>
+		<th>Cantidad</th>
+			<th>Subtotal</th>
+			<th>Quitar</th>
+				</tr>
+			</thead>
+			<tbody id="carrito-lista">
+				</tbody>
+		</table>
+		<p class="total">Total: <span id="carrito-total">S/ 0.00</span></p>
+		<div id="compatibilidad"></div>
+		<a class="boton" href="pago.html">Ir a pagar</a>
+		</div>
+			</main>
+		
+		<script src="js/tienda.js"></script>
+</body>
+</html>  

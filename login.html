@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,  initial-scale=1">
+<title>Ingreso | System</title>
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+	<div class="barra-superior">
+		<div class="contenedor">
+			<span>Tel: 904 666 000 · Lun a Sáb 9:00 a 18:00 </span>
+			<a href="contacto.html">Contactos</a>
+	</div> 
+	</div>
+	<!-- encabezado: logo, buscador y carrito -->
+	<header class="encabezado">
+    <div class="contenedor">
+		
+        <a class="logo" href="index.html">
+			<img src="imagenes/logo_horizontal.png" alt="system">
+        </a>
+		<form class="buscador">
+			<input type="text" placeholder="Buscar productos">
+   <button type="submit">Buscar</button>
+</form>
+	<a class="carrito-enlace" href="carrito.html">
+   Carrito <span class="carrito-contador">0</span>
+			</a>
+		    </div>
+</header>
+	<nav class="menu">
+   <ul>
+        <li><a href="index.html"> Inicio</a></li>
+	    <li><a href="tienda.html"> Tienda</a></li>
+	    <li><a href="carrito.html"> Carrito</a></li>
+	    <li><a href="pago.html"> Pago</a></li>
+	    <li><a class="actual" href="login.html"> Ingresar</a></li>
+	    <li><a href="nosotros.html"> Nosotros</a></li>
+	    <li><a href="contacto.html"> Contacto</a></li>
+   </ul>
+</nav>
+	<main>
+		<div class="contenedor">
+		<h1>Ingresar</h1>
+		<div class="dos-formularios">
+		<form id="form-registro">
+		<h2>Crear cuenta</h2>
+			<label for="reg-nombre">Nombre</label> 
+			<input type="text" id="reg-nombre" name="nombre" required>
+				
+			<label for="reg-correo">Correo</label> 
+			<input type="email" id="reg-correo" name="correo" required>
+			
+			<label for="reg-clave">Clave</label> 
+			<input type="password" id="reg-clave" name="clave" required>
+			
+			<button type="submit">Registrarme</button>
+			<p id="msg-registro"> </p>
+			</form>
+			<form id="form-login">
+		<h2>Ya tengo cuenta</h2>
+			<label for="log-correo">Correo</label> 
+			<input type="email" id="log-correo" name="correo" required>
+			
+			<label for="log-clave">Clave</label> 
+			<input type="password" id="log-clave" name="clave" required>
+			
+			<button type="submit">Ingresar</button>
+			<p id="msg-login"> </p>
+			</form>
+		</div>
+	</div>
+			</main>
+	
+		<script src="js/tienda.js"></script>
+</body>
+</html>  

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,  initial-scale=1">
+<title>Contacto | System</title>
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+	<div class="barra-superior">
+		<div class="contenedor">
+			<span>Tel: 904 666 000 · Lun a Sáb 9:00 a 18:00 </span>
+			<a href="contacto.html">Contactos</a>
+	</div> 
+	</div>
+	<!-- encabezado: logo, buscador y carrito -->
+	<header class="encabezado">
+    <div class="contenedor">
+		
+        <a class="logo" href="index.html">
+			<img src="imagenes/logo_horizontal.png" alt="system">
+        </a>
+		<form class="buscador">
+			<input type="text" placeholder="Buscar productos">
+   <button type="submit">Buscar</button>
+</form>
+	<a class="carrito-enlace" href="carrito.html">
+   Carrito <span class="carrito-contador">0</span>
+			</a>
+		    </div>
+</header>
+	<nav class="menu">
+   <ul>
+        <li><a href="index.html"> Inicio</a></li>
+	    <li><a href="tienda.html"> Tienda</a></li>
+	    <li><a href="carrito.html"> Carrito</a></li>
+	    <li><a href="pago.html"> Pago</a></li>
+	    <li><a href="login.html"> Ingresar</a></li>
+	    <li><a href="nosotros.html"> Nosotros</a></li>
+	    <li><a class="actual" href="contacto.html"> Contacto</a></li>
+   </ul>
+</nav>
+	<main>
+		<div class="contenedor">
+		<h1>Contacto</h1>
+		<form id="form-consulta">
+			<label for="con-nombre">Nombre</label>
+			<input type="text" id="con-nombre" name="nombre" required>
+			<label for="con-correo">Correo</label>
+				<input type="email" id="con-correo" name="correo" required>
+				
+				<label for="con-mensaje">Mensaje</label>
+				<textarea id="con-mensaje" name="mensaje" required></textarea>
+					
+					<button type="submit">Enviar consulta </button>
+					
+					<p id="msg-consulta"></p>
+					</form>
+		<section>
+			<h2>Datos de contacto</h2>
+			<ul>
+				<li>Teléfono:  904 666 000 </li>
+					<li>Correo: </li>
+						<li>Horario: Lun a Sáb 9:00 a 18:00</li>
+			</ul>
+				</section>
+			
+	</div>
+			</main>
+	
+		<script src="js/tienda.js"></script>
+</body>
+</html>  
